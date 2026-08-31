@@ -5,7 +5,7 @@ CREATE TABLE decisions (
     raw_input TEXT NOT NULL,
     decision TEXT NOT NULL,
     reasoning TEXT,
-    alternatives_rejected TEXT,
+    alternatives_rejected TEXT[],
     status VARCHAR(20) NOT NULL DEFAULT 'active'
         CHECK (status IN ('active', 'revisited', 'superseded')),
     related_decision_ids INTEGER[],
