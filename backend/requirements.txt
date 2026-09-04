@@ -1,0 +1,9 @@
+fastapi
+pydantic
+uvicorn
+sqlalchemy
+psycopg2-binary
+pgvector
+sentence-transformers
+google-genai
+python-dotenv
